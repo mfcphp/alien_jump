@@ -28,13 +28,6 @@ Instalação (Python):
 pip install pgzero pygame
 ```
 
-No Linux, suporte a OGG/MP3 depende de bibliotecas do sistema (SDL2 / SDL_mixer e codecs). Em distros baseadas no Debian/Ubuntu, instale:
-
-```bash
-sudo apt update
-sudo apt install libsdl2-2.0-0 libsdl2-mixer-2.0-0 libvorbisfile3
-```
-
 ### Como rodar
 
 Rode o jogo com `pgzrun` (recomendado):
